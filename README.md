@@ -57,7 +57,6 @@
 - [🐳 Docker Deployment](#-docker-deployment)
 - [📁 Project Directory Structure](#-project-directory-structure)
 - [🔐 Environment Variables](#-environment-variables)
-- [🐍 Contribution Activity](#-contribution-activity)
 - [❓ Frequently Asked Questions](#-faq)
 
 ---
@@ -454,20 +453,6 @@ self-healing-data-pipeline/
 | `XAI_API_KEY` | Optional | `None` | xAI API key from [console.x.ai](https://console.x.ai/). If omitted, rule-based fallback activates. |
 | `GROK_MODEL` | Optional | `grok-3` | Model identifier to use (`grok-3`, `grok-2`, `grok-beta`). |
 | `LOG_LEVEL` | Optional | `WARNING` | Logging verbosity (`DEBUG`, `INFO`, `WARNING`, `ERROR`). |
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/girish-indurkar/self-healing-data-pipeline/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/girish-indurkar/self-healing-data-pipeline/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/girish-indurkar/self-healing-data-pipeline/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
 
 ---
 
